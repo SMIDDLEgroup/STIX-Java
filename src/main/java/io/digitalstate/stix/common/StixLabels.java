@@ -21,6 +21,6 @@ public interface StixLabels {
     @JsonInclude(NON_EMPTY)
     @JsonPropertyDescription("The labels property specifies a set of classifications.")
     @Redactable
-    Set<@Length(min = 1) String> getLabels();@Leng
+    Set<@Length(min = 1) String> getLabels();
 
 }
